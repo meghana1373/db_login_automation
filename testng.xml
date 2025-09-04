@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutomationSuite">
+  <test name="InsertUsersThenLogin">
+    <classes>
+      <!-- Run InsertUsers first (populates DB) -->
+      <class name="com.demo.tests.InsertUsers"/>
+      <!-- Then run login test that reads DB and writes Excel -->
+      <class name="com.demo.tests.LoginPage"/>
+    </classes>
+  </test>
+</suite>
